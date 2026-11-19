@@ -115,6 +115,11 @@ rows are left OPEN for the human).
 | `references/emil-native-mobile-motion.md` | Touch feel laws, Apple spring table, projection/rubber-band math, haptics budget, mobile-web fix table |
 | `references/emil-break-ui-prototype.md` | Worst-case fixtures, failure-signature table, truncate/wrap rubric, stress gates G1–G3, variant-picker method |
 
+### External — the 12 principles of animation (taste, not proof)
+| File | Covers |
+|---|---|
+| `references/animation-12-principles.md` | Disney's 12 principles as open web sources describe them (the Lachina piece that prompted the ingest was never read): which apply per surface tier under R0, per-principle links to the existing easing/duration/spring/stagger values, external UI numbers recorded as divergences (not adopted), the rules that outrank any principle, game adaptation |
+
 Root-level references (shared assets, repo root):
 `../../references/{emoji-visualizations,image-fx,slide-animations,webgpu-viz-patterns}.md`,
 `../../docs/swiftui-conventions.md`.
@@ -157,6 +162,9 @@ Root-level references (shared assets, repo root):
 | Which deck theme for this content? | `generation-playbook.md` §3 + `studio-design-system.md` §2 |
 | Web vs native expression of the design system | `studio-design-system.md` §1 vs `apple-native-design.md` §P1–P3 |
 | Motion language for a new surface (subtle vs juicy) | `viz-motion-craft.md` §2, §7 + `motion-game-ux.md` §7 |
+| Which of the 12 animation principles apply to this surface? | `animation-12-principles.md` §2 + `emil-kowalski-index.md` R0 |
+| Add character to a deck / hero / celebration (anticipation, squash, overlap, exaggeration) | `animation-12-principles.md` §3 + `studio-design-system.md` §7 |
+| Player action feels laggy / enemy attack unreadable (animation side) | `animation-12-principles.md` §6 + `motion-game-ux.md` §7 |
 | Palette strategy (why generated OKLCh wheels fail) | `viz-motion-craft.md` §3 |
 | Perf budget as a design constraint, what degrades first | `viz-motion-craft.md` §4–5 |
 | Tuning params: sliders-first workflow (user preference) | `viz-motion-craft.md` §5 |
@@ -173,6 +181,8 @@ Root-level references (shared assets, repo root):
 | Pre-deploy: CSP, headers, analytics verification | `studio-design-system.md` §12–13 + playbook §9 |
 | Accessibility: reduced-motion, contrast, VoiceOver, 44px targets | `motion-game-ux.md` §9 + `apple-native-design.md` §P11 + checklists |
 | Photosensitivity / strobe audit | `viz-motion-craft.md` §2 + its reviewer checklist |
+| Review motion against the 12 animation principles | `animation-12-principles.md` checklist + §5 (outranking rules) |
+| Someone quotes a UI duration/easing "from the 12 principles" | `animation-12-principles.md` §4 (external numbers vs house canon) |
 | Image FX output — akella attribution present? | `studio-design-system.md` §14 |
 | Slide copy quality (Apple Style Guide) | `studio-design-system.md` §16 |
 
