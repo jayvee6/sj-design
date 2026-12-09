@@ -118,7 +118,7 @@ rows are left OPEN for the human).
 ### External — the 12 principles of animation (taste, not proof)
 | File | Covers |
 |---|---|
-| `references/animation-12-principles.md` | Disney's 12 principles as open web sources describe them (the Lachina piece that prompted the ingest was never read): which apply per surface tier under R0, per-principle links to the existing easing/duration/spring/stagger values, external UI numbers recorded as divergences (not adopted), the rules that outrank any principle, game adaptation |
+| `references/animation-12-principles.md` | Disney's 12 principles as open web sources describe them (the Lachina piece that prompted the ingest was never read): which apply per surface tier under R0, per-principle links to the existing easing/duration/spring/stagger values, external UI numbers recorded as divergences (not adopted), the rules that outrank any principle, game adaptation, Adobe's character-animation primer as a delta (§7: shape-language appeal, smear history, no numbers) |
 
 Root-level references (shared assets, repo root):
 `../../references/{emoji-visualizations,image-fx,slide-animations,webgpu-viz-patterns}.md`,
@@ -182,6 +182,7 @@ Root-level references (shared assets, repo root):
 | Accessibility: reduced-motion, contrast, VoiceOver, 44px targets | `motion-game-ux.md` §9 + `apple-native-design.md` §P11 + checklists |
 | Photosensitivity / strobe audit | `viz-motion-craft.md` §2 + its reviewer checklist |
 | Review motion against the 12 animation principles | `animation-12-principles.md` checklist + §5 (outranking rules) |
+| Character/mascot/emoji needs appeal (round vs angular shape language) | `animation-12-principles.md` §7 row 12 |
 | Someone quotes a UI duration/easing "from the 12 principles" | `animation-12-principles.md` §4 (external numbers vs house canon) |
 | Image FX output — akella attribution present? | `studio-design-system.md` §14 |
 | Slide copy quality (Apple Style Guide) | `studio-design-system.md` §16 |

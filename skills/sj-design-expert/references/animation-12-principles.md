@@ -23,6 +23,7 @@ source gives a number that differs from ours, it is recorded in §4 as a diverge
 | S | https://www.smashingmagazine.com/2012/10/motion-and-animation-a-new-mobile-ux-design-material | OK | Mobile mapping of all 12; restraint warnings. 2012, examples dated |
 | V | https://valhead.com/?p=2940 | OK | Which principles transfer to web; easing as the carrier |
 | U | https://uxcel.com/blog/12-principles-of-animation-a-guide-to-motion-design-133 | OK | NOT Disney's 12 (it is the "UX in Motion" set). Vocabulary only, §6 |
+| Ad | https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html | PARTIAL (added 2026-12-08) | Character-animation primer, no byline or date. Principles 1–11 and the start of 12 read as page text; the end of Appeal and the FAQs came back as a fetch summary only. §7 |
 | — | sites.google.com/view/intro-to-2d-animation (course notes) | OK | Tracks W closely; not counted as independent |
 | — | Corpus crosswalk: this skill's `references/*.md`, `SKILL.md`, root `references/*.md` | local | §2, §3 "house link" column, §5. Some files were read by section + keyword grep only (see UNVERIFIED) |
 | — | 2 UI articles (Medium/elpassion 403, mintlify 410), 5 university PDFs (login wall / 404), The Illusion of Life itself | FAILED / not read | Nothing |
@@ -35,7 +36,7 @@ All web pages were read through a fetch tool that returns a model-summarized ren
 
 | Gotcha | Evidence |
 |---|---|
-| The 12 come from hand-drawn character animation. No source ranks them or says which matter most. | W, G, C |
+| The 12 come from hand-drawn character animation. W, G, C do not rank them. Adobe soft-ranks two (squash & stretch "arguably the most fundamental", appeal "one of the most important") with no argument given: one marketing primer's opinion, not a priority order. | W, G, C, Ad |
 | They overlap and are not a checklist to max out. cg-wire says outright not to follow them rigidly. | C |
 | UI motion is judged on purpose and utility, not storytelling. Sources disagree on which principles survive the move to UI (§3, rows 3, 11, 12). | V, S, A, M |
 | Four principles fight interactivity: anticipation, squash & stretch, exaggeration, and follow-through on attacks. Wind-up before a player action is input lag. | G |
@@ -94,6 +95,7 @@ none of the 12 apply (`emil-design-eng-principles.md` §A).
 | Solid drawing, appeal in UI | S: character-focused, less relevant. V: appeal transfers well. A: remaps both. |
 | Exaggeration limits | W: restraint and balance. C: no warning against excess; too much realism removes the fun. |
 | Anticipation | W, C: add it. G: on a controllable actor it is input lag. Scope difference: ask who controls the actor. |
+| Ranking the 12 | Ad: squash & stretch most fundamental, appeal among the most important. W, G, C: no ranking. For UI the house order is set by §5, not by any source. |
 
 ### 4. External UI numbers vs house canon (not adopted)
 
@@ -149,6 +151,22 @@ UI-native terms worth borrowing when writing a motion brief (from U, definitions
 **value change** (number counts up), **overlay** (swipe reveals actions), **cloning** (FAB expands into options),
 **obscuration** (blur behind a dialog), **parallax**. The existing motion vocabulary is `emil-design-eng-principles.md` §M.
 
+### 7. Adobe primer delta (added 2026-12-08)
+
+Adobe's page is a character-animation primer. It restates the 12 and agrees with W on every definition. It has **no
+durations, no frame counts, no easing curves, and no UI guidance**: its whole claim on UI is one line, that the
+principles apply "from films to web design" (Ad). Do not cite it for a number. What it adds beyond §3:
+
+| # | Addition (all Ad, single source) | Use here |
+|---|---|---|
+| 1 | Volume rule stated as a constraint: stretch a ball vertically and its width must contract. The distortion should read as an outside force acting on the object. | Same rule as §3 row 1. The "outside force" test is a useful review question for squash on a deck/celebration object: what pushed it? The house gap (no non-uniform squash value) stays open. |
+| 3 | Staging framed as directing: camera placement, lighting, framing, composition, clutter removed so attention lands on what matters. Called "sometimes underestimated". | Composition-side wording for the cast-roles rule (`emil-web-motion-recipes.md` §7) and per-slide choreography. |
+| 4 | When to pick which: pose-to-pose for emotional or dramatic beats where composition matters; straight-ahead for fluid action, at the cost of drifting proportions. Disney mixed both. | Supports the §3 row 4 mapping (authored timelines for composed beats, simulation for fluid action). Still an Arbiter synthesis, not Adobe's claim. |
+| 5 | Follow-through: parts keep moving after the stop, then pull back toward the centre of mass. | Describes overshoot-then-settle in physical terms; values stay with the spring references in §3 row 5. |
+| 7 | Fast arcs blur; done on purpose it is a "smear". Credited to Chuck Jones, first used in a 1942 Warner Bros short to save time, still used in The Simpsons. | History for the smear note in §6. Fast-arc blur is also the failure mode: too fast and the shape is unreadable. |
+| 10 | Exaggeration should stay true to reality but push "just beyond" it. Example: the jaw-drop. | Same restraint position as W. |
+| 12 | Appeal has "no real formula". Shape language: round, childlike faces read as cute; strong, angular, symmetrical features read as heroic. Example: Bruno in Encanto, staged as a threat first, then made sympathetic. | The only source here with shape-language guidance. Relevant to emoji/character picks and mascots, not to UI chrome. |
+
 ## Reviewer checklist candidates
 
 Principle checks, each tied to the house rule that bounds it. Run §5 first; a failure there ends the discussion.
@@ -200,4 +218,8 @@ Wired into `SKILL.md` on 2026-11-19:
   were read by motion sections plus keyword grep; `review-verification-playbook.md`, `emil-break-ui-prototype.md` and root
   `webgpu-viz-patterns.md` by grep only. A "Gap" in §3 means nothing surfaced, not a proof of absence. Section pointers
   were spot-checked by the Arbiter for the Emil files, the divergence register and `studio-design-system.md` §7 only.
+- **Adobe (Ad), added 2026-12-08:** the fetch returned page text only up to the middle of the Appeal section. The rest
+  of the Bruno/Encanto example, the three FAQs (why the 12 matter, who invented them, types of animation) and the
+  related-links block came back as a model summary and are not used beyond the Bruno sentence in §7. The Chuck Jones
+  1942 smear claim is Adobe's alone and was not checked against another source. The page has no author or date.
 - Whether the Marvel and Dribbble pages are the same text was judged from fetch summaries, not a diff.
